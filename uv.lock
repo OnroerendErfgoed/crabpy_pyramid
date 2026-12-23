@@ -771,22 +771,21 @@ wheels = [
 
 [[package]]
 name = "pyramid"
-version = "2.1"
+version = "2.2a1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hupper" },
     { name = "plaster" },
     { name = "plaster-pastedeploy" },
-    { name = "setuptools" },
     { name = "translationstring" },
     { name = "venusian" },
     { name = "webob" },
     { name = "zope-deprecation" },
     { name = "zope-interface" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7e/f3/05b49d8bbc6f4592f8820d9e306e20b0b4c266171f3455c737c49b4a7338/pyramid-2.1.tar.gz", hash = "sha256:5a24bc1b5f9e0f0d1c0b6ddd1111e84c15dac44a07e3c1d24e74dd9bb4fc22eb", size = 2628991, upload-time = "2026-03-11T01:23:59.642Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/40/78/781f1318d73fb5e5bceeae41addc6ad849b146df6f14e920734034b371d5/pyramid-2.2a1.tar.gz", hash = "sha256:11459d262390bf9ca8d9f77b7fd236b32169bc808500e13805c6746b196bf2eb", size = 2653526, upload-time = "2026-12-11T06:18:39.643Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/d4/03a8f9b60b8f2a9198c962d08fd9b657c1c0797cbbde3793babbad200845/pyramid-2.1-py3-none-any.whl", hash = "sha256:0aa62604221f6a8ac6e77a0faa02a5b7a294d6675f15581d8d416dffe2ac98e7", size = 243407, upload-time = "2026-03-11T01:23:56.896Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/5c/6b3bc5e334ae13e14d61c75db588b4694c13452222653a14fde78020c7b8/pyramid-2.2a1-py3-none-any.whl", hash = "sha256:516f694ad3feb8c825dba4368e794195bcb00d37a97bf780619cc64e115ed9e7", size = 248632, upload-time = "2026-12-11T06:18:38.253Z" },
 ]
 
 [[package]]
@@ -930,11 +929,11 @@ wheels = [
 
 [[package]]
 name = "setuptools"
-version = "81.0.0"
+version = "84.1.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/0d/1c/73e719955c59b8e424d015ab450f51c0af856ae46ea2da83eba51cc88de1/setuptools-81.0.0.tar.gz", hash = "sha256:487b53915f52501f0a79ccfd0c02c165ffe06631443a886740b91af4b7a5845a", size = 1198299, upload-time = "2026-02-06T21:10:39.601Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/73/eb/7e5f628ee2eb168fecbf8026de7856b2543d6d609cc85f086b9a91ac93d6/setuptools-84.1.0.tar.gz", hash = "sha256:23657205b63d4d31395ab917815247f694aafad28cd21316bf5fd45a51048ea0", size = 1171783, upload-time = "2026-10-19T20:11:43.489Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e1/e3/c164c88b2e5ce7b24d667b9bd83589cf4f3520d97cad01534cd3c4f55fdb/setuptools-81.0.0-py3-none-any.whl", hash = "sha256:fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6", size = 1062021, upload-time = "2026-02-06T21:10:37.175Z" },
+    { url = "https://files.pythonhosted.org/packages/18/02/b4bbb90f8f29e334898ff45c6d9b1fffaa6f378017052b3023a06262b5f7/setuptools-84.1.0-py3-none-any.whl", hash = "sha256:5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9", size = 819380, upload-time = "2026-10-19T20:11:41.684Z" },
 ]
 
 [[package]]
